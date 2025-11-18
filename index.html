@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ghost X - Hacker Dark Tech</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+<!-- MATRIX BACKGROUND -->
+<canvas id="matrix"></canvas>
+
+<div class="container">
+
+    <div class="logo">GHOST <span>X</span></div>
+
+    <div class="menu">
+        <a href="#" onclick="showTool('terminal')">Terminal</a>
+        <a href="#" onclick="showTool('password')">Password Gen</a>
+        <a href="#" onclick="showTool('iplookup')">IP Lookup</a>
+        <a href="#" onclick="showTool('encryption')">Encrypt</a>
+        <a href="#" onclick="showTool('tutorials')">Tutorials</a>
+        <a href="#" onclick="showTool('ghostchat')">Ghost X Chat</a>
+    </div>
+
+    <div id="tool-container"></div>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
